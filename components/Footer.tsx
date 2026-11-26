@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ThemeToggle from "@/components/ThemeToggle";
 import { projects, site } from "@/lib/content";
+import OjdznCredit from "./OjdznCredit";
 
 const pages = [
   { href: "/", label: "Home" },
@@ -12,6 +13,7 @@ const pages = [
 
 export default function Footer({ cta = true }: { cta?: boolean }) {
   return (
+    <>
     <footer className="footer">
       {cta && (
       <div className="footer-cta">
@@ -92,5 +94,7 @@ export default function Footer({ cta = true }: { cta?: boolean }) {
         </a>
       </div>
     </footer>
+    <OjdznCredit from="niyiarts" />
+    </>
   );
 }
